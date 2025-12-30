@@ -15,7 +15,7 @@ Tor ağı üzerinden web sitelerini otomatik olarak tarayan, ekran görüntüsü
 2. **Projeyi klonlayın:**
    ```bash
    git clone https://github.com/07enesavci/Tor-Web-Scraper.git
-   cd Thor-Web-Scraper
+   cd Tor-Web-Scraper
    ```
 
 ### Yöntem 2: ZIP Olarak İndirme
