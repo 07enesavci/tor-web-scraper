@@ -1,5 +1,9 @@
 # Thor Web Scraper
 
+[![CI](https://github.com/07enesavci/tor-web-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/07enesavci/tor-web-scraper/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/github/license/07enesavci/tor-web-scraper)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/07enesavci/tor-web-scraper?sort=semver)](https://github.com/07enesavci/tor-web-scraper/releases)
+
 Tor ağı üzerinden web sitelerini otomatik olarak tarayan, ekran görüntüsü alan ve içeriklerini kaydeden Go tabanlı web scraper uygulaması.
 
 ## GitHub'tan İndirme

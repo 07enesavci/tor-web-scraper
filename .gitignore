@@ -1,0 +1,12 @@
+# Derlenmis ikililer / release ciktilari
+/dist/
+*.exe
+*.test
+# Scraper ciktilari
+/output/
+/screenshots/
+/results/
+# Ortam / OS
+.env
+.DS_Store
+Thumbs.db
